@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock, Paper, Scissors Game</title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Game Header -->
+    <header>
+        <h1>Rock, Paper, Scissors</h1>
+        <p>Enter your name, start the game and choose Rock, Paper or Scissors.</p>
+    </header>
+
+    <!-- Player Name Section -->
+    <section>
+        <h2>Player Information</h2>
+
+        <label for="playerName">Your Name:</label>
+        <input type="text" id="playerName">
+
+        <button onclick="startGame()">Start Game</button>
+
+        <p id="welcome"></p>
+    </section>
+
+    
+	<!-- Game Section -->
+	<section class="game-section">
+
+		<div class="game-buttons">
+			<button onclick="playRound('rock')">Rock</button>
+			<button onclick="playRound('paper')">Paper</button>
+			<button onclick="playRound('scissors')">Scissors</button>
+		</div>
+
+		<div class="choices">
+
+				<div class="choice">
+				<h3>You</h3>
+				<img id="playerImg" src="rock.png" alt="Player">
+			</div>
+
+			<h2>VS</h2>
+
+			<div class="choice">
+				<h3>Computer</h3>
+				<img id="computerImg" src="rock.png" alt="Computer">
+			</div>
+		</div>
+	</section>
+
+
+    <!-- Result and Scoreboard -->
+    <section>
+        <h2>Game Result</h2>
+
+        <p id="result"></p>
+
+        <p>
+            Wins: <span id="wins">0</span> |
+            Losses: <span id="losses">0</span> |
+            Draws: <span id="draws">0</span>
+        </p>
+    </section>
+
+    <!-- History Table -->
+    <section>
+        <h2>Game History</h2>
+
+        <table id="history">
+            <tr>
+                <th>Round</th>
+                <th>You</th>
+                <th>Computer</th>
+                <th>Result</th>
+            </tr>
+        </table>
+
+        <br>
+
+        <button onclick="showSummary()">Show Summary</button>
+        <button onclick="resetGame()">Reset</button>
+
+        <p id="summary"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p id="startTime"></p>
+        <p>&copy; 2026 Computer Science Club</p>
+    </footer>
+
+    <!-- Link external JavaScript -->
+    <script src="game.js"></script>
+
+</body>
+</html>
